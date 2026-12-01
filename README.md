@@ -72,8 +72,8 @@ Je vous souhaite une excellente dégustation.
 
 Veuillez agréer, Monsieur Thoizon, l'expression
 de mes baisers les plus distingués,
-délicatement déposés dans votre cou.
+délicatement déposés dans votre cou et partout ailleurs.
 
-**Elektra** : https://anaismssn.github.io/elektracalendar2026/
+**Elektra** 
 
-*Made with love, desire & a few bugs.*
+*Made with love, desire & a few bugs.* -> : https://anaismssn.github.io/elektracalendar2026/
