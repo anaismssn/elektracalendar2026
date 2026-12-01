@@ -36,13 +36,14 @@ publics est vivement déconseillée.
 
 ## 📜 Règlement intérieur
 
-- 😈 **Ouverture anticipée formellement proscrite.**
+
+- 🦶🏽 **Ouverture anticipée formellement proscrite.**
   Si vous tentez d'ouvrir une case prématurément,
   celle-ci se mettra à trembler — à mon ouverture de jambes —
   et vous indiquera quand revenir.
   Sorry not sorry (:
 
-- 🐯 **Consultation rétrospective.**
+- 🐅 **Consultation rétrospective.**
   Le bouton « Réafficher les cases » vous permettra
   de contempler à nouveau les photographies,
   celles-ci disparaissant autrement après consultation.
