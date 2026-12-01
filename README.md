@@ -11,13 +11,28 @@ laisse le soin d'identifier la nature.
 
 #ProfilHybride
 
+## 🔐 Authentification
+
+Je vous laisse le soin de découvrir le mot de passe
+par vos propres moyens.
+
+Dans l'éventualité où vos recherches demeureraient
+infructueuses, un indice pourra vous être communiqué
+sur demande.
+
+Toutefois, au regard de vos capacités intellectuelles
+présumées, j'ose espérer que cette assistance ne sera
+point nécessaire.
+
+#BigBrain
+
 ## ⚙️ Utilisation
 
 La navigation se veut relativement intuitive, en espérant
 toutefois que l'UX Design soit à votre convenance.
 
 ⚠️ La consultation de cette interface dans les lieux
-publics est vivement déconseillée.
+publics est vivement déconseillée. Et je vous laisse découvrir
 
 ## 📜 Règlement intérieur
 
