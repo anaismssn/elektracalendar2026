@@ -32,7 +32,7 @@ La navigation se veut relativement intuitive, en espérant
 toutefois que l'UX Design soit à votre convenance.
 
 ⚠️ La consultation de cette interface dans les lieux
-publics est vivement déconseillée. Et je vous laisse découvrir
+publics est vivement déconseillée. 
 
 ## 📜 Règlement intérieur
 
