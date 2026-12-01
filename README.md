@@ -59,6 +59,6 @@ Veuillez agréer, Monsieur Thoizon, l'expression
 de mes baisers les plus distingués,
 délicatement déposés dans votre cou.
 
-**Elektra**
+**Elektra** : https://anaismssn.github.io/elektracalendar2026/
 
 *Made with love, desire & a few bugs.*
