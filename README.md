@@ -36,7 +36,7 @@ publics est vivement déconseillée.
 
 Pour refermer une case après consultation, je vous
 prie de bien vouloir cliquer dans le vide plutôt
-que sur la croix.
+que sur le bouton Fermer.
 
 Mes compétences techniques ayant rencontré certaines
 limites, je sollicite votre indulgence et vous prie
